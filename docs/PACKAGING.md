@@ -1,3 +1,5 @@
+> Historical notes for the previous implementation at `27dd45f6992e`. See the [current packaging](../README.md#packaging).
+
 # Byzantine Anno Mundi Calendar packaging
 
 Version: `VERSION`. Package: `infiltrator-calendar-byzantine`.

@@ -1,3 +1,5 @@
+> Historical notes for the previous implementation at `27dd45f6992e`. See the [current build and test](../README.md#build-and-test).
+
 # Byzantine Anno Mundi Calendar — copy validation
 
 ## Completed checks
