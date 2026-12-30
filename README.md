@@ -2,11 +2,8 @@
 
 The Byzantine creation era labels years from a traditional chronology of the world. Its September boundary follows the Byzantine civil and ecclesiastical year. The day count underneath uses the Julian calendar. An indiction is a separate fifteen-year cycle and cannot by itself determine a date.
 
-The InfiltratorOS calendar resource `byzantine` implements the [Byzantine Anno Mundi Calendar reference](docs/reference/README.md). The reference covers the selected historical convention, calculations, numerical limits, worked examples, vocabulary, public interface and sources.
+The InfiltratorOS calendar resource `byzantine` implements the rules in the [Byzantine Anno Mundi Calendar manual](docs/GUIDE.pdf). The PDF includes the historical convention, calculations, numerical limits, worked examples, vocabulary, public interface, reconstruction procedure, tests and sources.
 
-- [Offline reconstruction and independent testing](docs/reference/REBUILD.md)
-- [Feature and evidence register](docs/reference/COVERAGE.md)
-- [Illustrated reading guide](docs/GUIDE.pdf)
 - [Source history](SOURCE.md)
 
 ## Build and verify

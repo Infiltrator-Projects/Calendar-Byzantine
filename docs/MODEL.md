@@ -1,6 +1,6 @@
 # Byzantine Anno Mundi Calendar · model
 
-[Complete reference](reference/README.md) · [Rebuild and test](reference/REBUILD.md) · [Coverage register](reference/COVERAGE.md)
+[Reference manual, reconstruction and verification (PDF)](GUIDE.pdf)
 
 The Byzantine creation era labels years from a traditional chronology of the world. Its September boundary follows the Byzantine civil and ecclesiastical year. The day count underneath uses the Julian calendar. An indiction is a separate fifteen-year cycle and cannot by itself determine a date.
 
