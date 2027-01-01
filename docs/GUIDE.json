@@ -22,7 +22,6 @@
   "model": "For Julian years in the positive common-era range, add 5508 before September and 5509 from September onward. Conversion remains anchored to the underlying day coordinate.",
   "limits": "This is the Constantinopolitan convention; other medieval sources may use different world-era or year-start rules.",
   "sources": [
-    "https://en.wikipedia.org/wiki/Byzantine_calendar",
     "https://github.com/Infiltrator-Projects/Calendar-Byzantine",
     "Model evidence: https://github.com/Infiltrator-Projects/Calendar-Byzantine/blob/main/docs/MODEL.md"
   ]
