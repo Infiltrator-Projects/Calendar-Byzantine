@@ -23,3 +23,7 @@ The portable resource is `build/Byzantine Anno Mundi Calendar.so`. Use `make deb
 ## Model boundary
 
 The September convention must accompany the era in any exchange of data. Other creation eras and January-style year changes give different numbers.
+
+## Installed files
+
+The portable and native packages install `/System/Libraries/Calendars/Byzantine Anno Mundi.so` and `/System/Resources/Manuals/Calendars/Byzantine Anno Mundi.pdf`. The package identifier remains `calendar-byzantine`.
